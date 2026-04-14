@@ -1,0 +1,15 @@
+Built the workflow in [benchmark_leaderboard/workflow.py](/home/yol013/test_codex/benchmark_leaderboard/workflow.py:1), with live arXiv/Semantic Scholar clients in [benchmark_leaderboard/sources.py](/home/yol013/test_codex/benchmark_leaderboard/sources.py:1), result extraction in [benchmark_leaderboard/extraction.py](/home/yol013/test_codex/benchmark_leaderboard/extraction.py:1), and Markdown rendering in [benchmark_leaderboard/render.py](/home/yol013/test_codex/benchmark_leaderboard/render.py:1). The CLI entry point is [benchmark_leaderboard/cli.py](/home/yol013/test_codex/benchmark_leaderboard/cli.py:1).
+
+The code imports real `pydantic_graph` when available and otherwise uses the local compatibility shim in [benchmark_leaderboard/graph_api.py](/home/yol013/test_codex/benchmark_leaderboard/graph_api.py:1) and [benchmark_leaderboard/graph_compat.py](/home/yol013/test_codex/benchmark_leaderboard/graph_compat.py:1), since this workspace did not have the package installed. The graph resolves the benchmark paper, paginates citations with rate limiting, scans each citing paper, extracts benchmark rows, records qualitative-only mentions, and writes both Markdown and Mermaid output.
+
+Validated headlessly with `python -m pytest -q` and a fixture-backed LongMemEval run:
+- Leaderboard: [outputs/longmemeval_leaderboard.md](/home/yol013/test_codex/outputs/longmemeval_leaderboard.md:1)
+- Graph diagram: [outputs/longmemeval_workflow.mmd](/home/yol013/test_codex/outputs/longmemeval_workflow.mmd:1)
+
+The generated LongMemEval artifact currently scans 4 curated citing papers and extracts 9 results, with `Hindsight` at `91.4%` on top and a note that RMM mentions the benchmark without an absolute numeric score. Tests are in [tests](/home/yol013/test_codex/tests/test_workflow.py:1).
+
+To run against live APIs outside this sandbox, use:
+```bash
+python -m benchmark_leaderboard.cli LongMemEval
+```
+Add `OPENAI_API_KEY` and `--llm-model ...` if you want the optional LLM fallback for harder figure/table extraction.

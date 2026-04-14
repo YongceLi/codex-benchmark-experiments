@@ -1,0 +1,7 @@
+{
+  "source_repository": "https://github.com/pydantic/pydantic-ai",
+  "source_branch": "main",
+  "source_subdirectory": "docs",
+  "synced_from_commit": "b23d6dcc3d71e86f5381366d9855683ad1459eaa",
+  "upstream_commit_timestamp": "2026-04-13T19:35:05+05:30"
+}

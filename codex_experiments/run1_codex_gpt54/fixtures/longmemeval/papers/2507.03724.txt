@@ -1,0 +1,9 @@
+MemOS benchmark summary
+
+MemOS-1031 | LongMemEval | Accuracy | 77.8
+Memobase | LongMemEval | Accuracy | 72.4
+Mem0 | LongMemEval | Accuracy | 66.4
+Zep | LongMemEval | Accuracy | 63.8
+Supermemory | LongMemEval | Accuracy | 58.4
+MemU | LongMemEval | Accuracy | 38.4
+

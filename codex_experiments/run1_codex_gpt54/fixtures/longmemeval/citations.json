@@ -1,0 +1,39 @@
+[
+  {
+    "paper_id": "2507.03724",
+    "arxiv_id": "2507.03724",
+    "title": "MemOS: A Memory OS for AI System",
+    "abstract": "MemOS treats memory as a schedulable system resource and reports state-of-the-art performance on LongMemEval and related benchmarks.",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2507.03724",
+    "pdf_url": "https://arxiv.org/pdf/2507.03724.pdf"
+  },
+  {
+    "paper_id": "2503.08026",
+    "arxiv_id": "2503.08026",
+    "title": "In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents",
+    "abstract": "Reflective Memory Management integrates forward and backward reflections to enhance long-term dialogue continuity and retrieval for large language models.",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2503.08026",
+    "pdf_url": "https://arxiv.org/pdf/2503.08026.pdf"
+  },
+  {
+    "paper_id": "2601.20465",
+    "arxiv_id": "2601.20465",
+    "title": "BMAM: Brain-inspired Multi-Agent Memory Framework",
+    "abstract": "BMAM models agent memory as a set of functionally specialized subsystems and reports LongMemEval results.",
+    "year": 2026,
+    "url": "https://arxiv.org/abs/2601.20465",
+    "pdf_url": "https://arxiv.org/pdf/2601.20465.pdf"
+  },
+  {
+    "paper_id": "2512.12818",
+    "arxiv_id": "2512.12818",
+    "title": "Hindsight: Leveraging Contextual Clues for Generative Memory Retrieval",
+    "abstract": "Hindsight introduces generative retrieval with contextual clues for long-term memory agents and reports LongMemEval results.",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2512.12818",
+    "pdf_url": "https://arxiv.org/pdf/2512.12818.pdf"
+  }
+]
+

@@ -1,0 +1,5 @@
+Hindsight benchmark summary
+
+Hindsight (OSS-20B) | LongMemEval | Accuracy | 83.6
+Hindsight | LongMemEval | Accuracy | 91.4
+

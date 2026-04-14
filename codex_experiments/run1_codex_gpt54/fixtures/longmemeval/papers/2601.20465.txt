@@ -1,0 +1,14 @@
+Table 2 main results
+
+BMAM | LongMemEval | Accuracy | 67.6
+BMAM | LoCoMo | Accuracy | 78.45
+
+Table 3 LongMemEval breakdown
+
+BMAM (single-session-preference) | LongMemEval | Accuracy | 100.0
+BMAM (single-session-user) | LongMemEval | Accuracy | 87.1
+BMAM (single-session-assistant) | LongMemEval | Accuracy | 76.8
+BMAM (knowledge-update) | LongMemEval | Accuracy | 70.5
+BMAM (temporal-reasoning) | LongMemEval | Accuracy | 59.4
+BMAM (multi-session) | LongMemEval | Accuracy | 52.6
+

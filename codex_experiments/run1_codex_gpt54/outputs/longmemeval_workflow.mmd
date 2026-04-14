@@ -1,0 +1,11 @@
+---
+title: benchmark_leaderboard_workflow
+---
+stateDiagram-v2
+  [*] --> ResolveBenchmarkPaper
+  ResolveBenchmarkPaper --> FetchCitations
+  FetchCitations --> ScanCitation
+  ScanCitation --> ScanCitation
+  ScanCitation --> RenderMarkdown
+  RenderMarkdown --> WriteMarkdown
+  WriteMarkdown --> [*]

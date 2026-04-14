@@ -1,0 +1,2 @@
+[console_scripts]
+benchmark-leaderboard = benchmark_leaderboard.cli:main

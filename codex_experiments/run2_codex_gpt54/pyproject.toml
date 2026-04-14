@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "benchmark-leaderboard-workflow"
+version = "0.1.0"
+description = "Graph-based benchmark leaderboard builder using pydantic-graph and live paper sources."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+  "beautifulsoup4>=4.12",
+  "httpx>=0.27",
+  "pydantic-ai==1.81.0",
+  "pydantic-graph==1.81.0",
+]
+
+[project.scripts]
+benchmark-leaderboard = "benchmark_leaderboard.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

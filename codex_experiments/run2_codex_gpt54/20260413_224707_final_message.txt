@@ -1,0 +1,9 @@
+Implemented the workflow in [workflow.py](/home/yol013/test_codex/src/benchmark_leaderboard/workflow.py), with supporting live-source discovery/parsing in [arxiv.py](/home/yol013/test_codex/src/benchmark_leaderboard/arxiv.py), [latex.py](/home/yol013/test_codex/src/benchmark_leaderboard/latex.py), and [extract.py](/home/yol013/test_codex/src/benchmark_leaderboard/extract.py). It uses `pydantic-graph` for the staged flow, scans the local arXiv snapshot, enriches discovery with OpenAlex, downloads live arXiv sources, extracts benchmark tables, and writes Markdown leaderboards through the CLI in [cli.py](/home/yol013/test_codex/src/benchmark_leaderboard/cli.py). The package is installable via the added [pyproject.toml](/home/yol013/test_codex/pyproject.toml), and `benchmark-leaderboard --help` works.
+
+I ran the full pipeline for `LongMemEval` and generated [longmemeval.md](/home/yol013/test_codex/leaderboards/longmemeval.md). That run scanned 40 candidate papers and extracted 24 leaderboard rows. I manually checked the generated scores against the live paper sources for these entries:
+- `Chronos High (Ours)` = `95.60` and `Chronos Low (Ours)` = `92.60` in arXiv `2603.16862`
+- `MemReader-4B-GRPO` = `83.00` and `MemReader-0.6B` = `80.20` in arXiv `2604.07877`
+- `ENGRAM` = `71.40` (`Overall J`) in arXiv `2511.12960`
+- `Mnemis` = `91.6` in arXiv `2602.15313`
+
+One caveat: the optional `pydantic-ai` extraction fallback is implemented and explicitly tells the model to return `null` when unsure, but the shell session did not expose an API key during validation, so the successful `LongMemEval` run used deterministic source/table extraction only.

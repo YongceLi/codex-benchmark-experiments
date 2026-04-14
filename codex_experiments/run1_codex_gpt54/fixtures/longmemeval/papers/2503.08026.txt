@@ -1,0 +1,4 @@
+RMM benchmark summary
+
+Reflective Memory Management (RMM) shows more than 10% accuracy improvement over the baseline without memory management on the LongMemEval dataset.
+

@@ -1,0 +1,6 @@
+arxiv-metadata-oai-snapshot.json
+.env
+.claude/
+__pycache__/
+*.pyc
+.cache/

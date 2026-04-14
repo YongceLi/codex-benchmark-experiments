@@ -1,0 +1,28 @@
+[
+  {
+    "paper_id": "2410.10813",
+    "arxiv_id": "2410.10813",
+    "title": "LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory",
+    "abstract": "Recent large language model (LLM)-driven chat assistant systems have integrated memory components to track user-assistant chat histories, enabling more accurate and personalized responses. However, their long-term memory capabilities in sustained interactions remain underexplored. We introduce LongMemEval, a comprehensive benchmark designed to evaluate five core long-term memory abilities of chat assistants: information extraction, multi-session reasoning, temporal reasoning, knowledge updates, and abstention. With 500 meticulously curated questions embedded within freely scalable user-assistant chat histories, LongMemEval presents a significant challenge to existing long-term memory systems.",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2410.10813",
+    "pdf_url": "https://arxiv.org/pdf/2410.10813.pdf"
+  },
+  {
+    "paper_id": "2412.99999",
+    "arxiv_id": "2412.99999",
+    "title": "LongMemEval for Synthetic Memory Traces",
+    "abstract": "We analyze LongMemEval results from existing systems.",
+    "year": 2024,
+    "url": "https://arxiv.org/abs/2412.99999"
+  },
+  {
+    "paper_id": "2501.11111",
+    "arxiv_id": "2501.11111",
+    "title": "Scaling Conversational Memory in Long Context Models",
+    "abstract": "This paper mentions LongMemEval in passing while focusing on training.",
+    "year": 2025,
+    "url": "https://arxiv.org/abs/2501.11111"
+  }
+]
+
